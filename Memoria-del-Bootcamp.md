@@ -1,0 +1,3 @@
+| Día | Ejercicios realizados |
+| ---------- |
+| 07/01/2019 | - |
