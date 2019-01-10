@@ -1,4 +1,4 @@
-| Día | Conocimientos | Ejercicios realizados |
+| Día | PDF | Ejercicios realizados |
 | :----: | :-----: | :------: |
 | [14/12/2018](https://github.com/edunavarro13/bootcamp/tree/master/14-12-18%20(css3)) | - | <ul><li>Portfolio.</li></ul> |
 | [13/12/2018](https://github.com/edunavarro13/bootcamp/tree/master/13-12-18%20(css2)) | - | - |
