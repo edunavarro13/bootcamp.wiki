@@ -1,5 +1,6 @@
 | Día | PDF | Ejercicios realizados |
 | :----: | :-----: | :------: |
+| [18/01/2019](https://github.com/edunavarro13/bootcamp/tree/master/18-01-19) | <ul><li>[Prueba técnica API Rest](https://github.com/edunavarro13/bootcamp/blob/master/18-01-19/apirest-trello.pdf).</li></ul> | - |
 | <ul><li>16/01/2019</li><li>17/01/2019</li></ul> | <ul><li>[GIT](https://github.com/edunavarro13/bootcamp/blob/master/11-12-18%20(git%2C%20html)/Fundamentos-GIT.pdf).</li></ul> | <ul><li>[Iniciado proyecto trello](https://github.com/edunavarro13/ProyectoTrello).</li></ul> |
 | [15/01/2019](https://github.com/edunavarro13/bootcamp/tree/master/15-01-19) | <ul><li>[CSS Grid](https://github.com/edunavarro13/bootcamp/blob/master/12-12-18%20(css1)/Fundamentos-CSS.pdf).</li><li>[Angular 2 Guia de estilos y router](https://github.com/edunavarro13/bootcamp/blob/master/08-01-19%20(node%2C%20angular)).</li></ul> | <ul><li>[Ejercicios Grid Garden.](http://cssgridgarden.com/#es)</li><li>[API Angular v2 Routing](https://github.com/edunavarro13/APIAngular).</li></ul> |
 | [14/01/2019](https://github.com/edunavarro13/bootcamp/tree/master/14-01-19) | <ul><li>[ES6 Promises](https://github.com/edunavarro13/bootcamp/blob/master/19-12-18%20(es6)/jsES6.pdf).</li></ul> | <ul><li>Ejercicios NodeSchool Promises It Won't Hurt.</li></ul> |
